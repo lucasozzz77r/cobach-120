@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materias - COBACH 120 Nachig</title>
+
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+           
+        }
+
+     
+        .top-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: #ffffff;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo-section img {
+            height: 70px;
+        }
+
+        .titles h1 {
+            color: #041158;
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .titles p {
+            color: #888;
+            font-size: 14px;
+        }
+
+       
+        .main-nav {
+            background-color: #04114b;
+            padding: 15px 50px;
+        }
+
+        .main-nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+            margin: 0;
+            padding: 0;
+        }
+
+        .main-nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        
+        .materias {
+            padding: 50px;
+            background-color: #f4f6fb;
+        }
+
+        .materias h2 {
+            text-align: center;
+            color: #041158;
+            margin-bottom: 40px;
+        }
+
+        .grid-materias {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .materia {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            border: 2px solid #04114b
+        }
+
+        .materia:hover {
+            transform: scale(1.05);
+        }
+
+        .materia img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .materia h3 {
+            text-align: center;
+            padding: 15px;
+            color: #041158;
+        }
+         .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .search-bar {
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 1px solid #ddd;
+            background-color: #f9f9f9;
+            width: 200px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .social-circle {
+            width: 32px;
+            height: 32px;
+            background-color:hwb(0 1% 57%);
+            border-radius: 50%;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .btn-acceso {
+            background-color:#7a0505;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header class="top-header">
+    <div class="logo-section">
+        <img src="logo.png">
+        <div class="titles">
+            <h1>COBACH</h1>
+            <p>Materias del Plantel 120 Nachig</p>
+        </div>
+    </div>
+     <div class="header-actions">
+            <input type="text" class="search-bar" placeholder="Buscar ...">
+            <div class="social-icons">
+                <a href="#" class="social-circle">f</a>
+                <a href="#" class="social-circle">t</a>
+            </div>
+            <a href="#" class="btn-acceso">Acceso Plataforma ⚙️</a>
+        </div>
+</header>
+
+ <nav class="main-nav">
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="#">Nuestro Plantel ⌄</a></li>
+            <li><a href="materias.html">Materias</a></li>
+            <li><a href="DOCENTES.HTML">Docentes ⌄</a></li>
+            <li><a href="VIDA.HTML">Vida Estudiantil ⌄</a></li>
+        
+            <li><a href="#">Contacto</a></li>
+        </ul>
+    </nav>
+
+<section class="materias">
+    <h2>Nuestras Materias</h2>
+
+    <div class="grid-materias">
+
+        <div class="materia">
+            <img src="temas.jfif"> 
+            <h3>temas selectos de matematicas </h3>
+        </div>
+
+        <div class="materia">
+            <img src="pensamiento.jfif"> 
+            <h3>pensamiento variacional</h3>
+        </div>
+
+        <div class="materia">
+            <img src="admin.jfif"> 
+            <h3>fundamentos de la administracion </h3>
+        </div>
+
+        <div class="materia">
+            <img src="web.jfif"> 
+            <h3>paginas web</h3>
+        </div>
+
+        <div class="materia">
+            <img src="organis.jfif"> 
+            <h3>organismos</h3>
+        </div>
+
+        <div class="materia">
+            <img src="salud.jfif"> 
+            <h3>salud integral</h3>
+        </div>
+
+        <div class="materia">
+            <img src="historia.jfif"> 
+            <h3>consciencia historica</h3>
+        </div>
+
+        <div class="materia">
+            <img src="sociedad.jfif"> 
+            <h3>comunicacion y sociedad </h3>
+        </div>
+
+        <div class="materia">
+            <img src="socio.jfif"> 
+            <h3>formacion socio emocional </h3>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

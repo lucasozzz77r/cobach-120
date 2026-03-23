@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docentes - COBACH 120 Nachig</title>
+    <style>
+    
+        body {
+    background-image: url(plantel.jpeg); 
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.seccion-docentes {
+    background-color: rgba(255, 255, 255, 0.8); 
+    margin-top: 50px;
+    border-radius: 20px;
+    padding: 30px;
+}
+
+        
+        .main-header {
+            width: 100%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+       
+        .header-top {
+            background-color: #f0ebe1; 
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+       
+        .logo-img {
+            width: 50px; 
+            height: auto;
+        }
+
+        .logo-text h1 {
+            margin: 0;
+            font-size: 1.2em;
+            color: #1a1a1a;
+        }
+
+        .logo-text h2 {
+            margin: 2px 0;
+            font-size: 1.1em;
+            font-weight: normal;
+            color: #333;
+        }
+
+        .logo-text p {
+            margin: 0;
+            font-size: 0.8em;
+            font-style: italic;
+            color: #666;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .search-bar {
+            padding: 8px 15px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+            background-color: transparent;
+            outline: none;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 10px;
+        }
+
+        .icon-circle {
+            width: 30px;
+            height: 30px;
+            background-color: #333;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9em;
+        }
+
+        .btn-plataforma {
+            background-color: #211d1a;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9em;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+       
+        .header-nav {
+            background-color: #0d2340; 
+            padding: 0 40px;
+        }
+
+        .header-nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 30px;
+        }
+
+        .header-nav ul li a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 0;
+            font-size: 0.95em;
+            font-weight: 500;
+        }
+
+        .header-nav ul li a:hover {
+            color: #a3c2e0;
+        }
+
+       
+        .seccion-docentes {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .titulo-seccion {
+            text-align: center;
+            color: #1b5e3a;
+            font-size: 2.5em;
+            margin-bottom: 40px;
+        }
+
+        .grid-docentes {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+        }
+
+        .tarjeta-docente {
+            background-color: #bca1fa;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+            border-top: 5px solid #04145a;
+        }
+
+        .tarjeta-docente:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        .foto-profe {
+            width: 180px;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 10px;
+            border: 3px solid #04145a;
+            margin-bottom: 15px;
+        }
+
+        .nombre-docente {
+            font-size: 1.3em;
+            color: #04145a;
+            margin: 10px 0 5px 0;
+        }
+
+        .cargo-docente {
+            font-weight: bold;
+            font-size: 1em;
+            color: #555;
+            margin: 0 0 15px 0;
+        }
+
+        .descripcion-docente {
+            font-size: 0.95em;
+            color: #666;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>    
+     
+    
+
+    <header class="main-header">
+        <div class="header-top">
+            <div class="logo-container">
+                <img src="logo.png" alt="Logo COBACH" class="logo-img">
+                <div class="logo-text">
+                    <h1>COBACH</h1>
+                    <h2>COLEGIO DE BACHILLERES PLANTEL 120 NACHIG</h2>
+                    <p>Formando jóvenes con identidad y futuro</p>
+                </div>
+            </div>
+            
+            <div class="header-actions">
+                <input type="text" placeholder="Buscar ..." class="search-bar">
+                <div class="social-icons">
+                    <a href="#" class="icon-circle">f</a>
+                    <a href="#" class="icon-circle">t</a>
+                </div>
+                <a href="#" class="btn-plataforma">Acceso Plataforma ⚙</a>
+            </div>
+        </div>
+
+        <nav class="header-nav">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="#">Nuestro Plantel ⌄</a></li>
+                <li><a href="materias.html">Materias ⌄</a></li>
+                <li><a href="docentes.html">Docentes ⌄</a></li>
+                <li><a href="VIDA.HTML">Vida Estudiantil ⌄</a></li>
+            
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="seccion-docentes">
+
+        <div class="grid-docentes">
+            <div class="tarjeta-docente">
+                <img src="licabuid.jpeg" alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Mtro. Abiud victorico santos Gomez</h3>
+                <p class="cargo-docente">maestro en comunicacion </p>
+                <p class="descripcion-docente">El lic. abuid tiene 10 años dando clases en el plantel</p>
+            </div>
+            <div class="tarjeta-docente">
+                <img src="ingmoguel.jpeg" alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Mtro. Luis edmundo moguel alcazar</h3>
+                <p class="cargo-docente">Profesor de Matemáticas</p>
+                <p class="descripcion-docente">Inculcando pasión por los números y el pensamiento lógico. Especialista en didáctica de las matemáticas.</p>
+            </div>
+            <div class="tarjeta-docente">
+                <img src="docalberto.jpeg" alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Mtro. José alberto espinoza Hernandez</h3>
+                <p class="cargo-docente">Profesor en historia</p>
+                <p class="descripcion-docente">inculcando la historia de nuestros antepasados .</p>
+            </div>
+            <div class="tarjeta-docente">
+                <img src="INGENELY.jpeg" alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Mtro. José neli urbina trujillo </h3>
+                <p class="cargo-docente">Profesor de Informática</p>
+                <p class="descripcion-docente">Preparando a los alumnos para el futuro digital con herramientas tecnológicas y programación básica.</p>
+            </div>
+            <div class="tarjeta-docente">
+                <img src="biologoarzola.jpeg"alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Mtro. Joel antelmo arzola Hernandez</h3>
+                <p class="cargo-docente">Profesor de biologia </p>
+                <p class="descripcion-docente">Preparando a los alumnos para crear fentanilo :0</p>
+            </div>
+            <div class="tarjeta-docente">
+                <img src="LICLUPITA.jpeg" alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Lic. lupita</h3>
+                <p class="cargo-docente">se encarga de los documentos </p>
+                <p class="descripcion-docente">ella se encarga de papeleo</p>
+            </div>
+            <div class="tarjeta-docente">
+                <img src="LICANEVI.jpeg" alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Lic. Anevi</h3>
+                <p class="cargo-docente">Se encarga de los equipos tecnologicos </p>
+                <p class="descripcion-docente">ella esta acargo de verificar si todos los equipos estan en su lugar </p>
+            </div>
+            <div class="tarjeta-docente">
+                <img src="LICLINET.jpeg" alt="Foto de los profes" class="foto-profe">
+                <h3 class="nombre-docente">Lic. linet</h3>
+                <p class="cargo-docente">checa a los alumnos</p>
+                <p class="descripcion-docente">verifica que todos los alumnos esten en orden </p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
